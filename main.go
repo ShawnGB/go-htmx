@@ -17,6 +17,7 @@ func main() {
 
 	// Routes
 	http.HandleFunc("/", handlers.IndexHandler)
+	http.HandleFunc("/about", handlers.AboutHandler)
 
 	log.Fatal(http.ListenAndServe(":8080", nil))
 }
